@@ -1,0 +1,61 @@
+/* Global Theme - Dark & Modern */
+body {
+    background-color: #0e1117;
+    color: #fafafa;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Glassmorphism Card Style */
+.css-1r6slb0, .css-12oz5g7 {
+    background-color: #1e1e1e !important;
+    border: 1px solid #333 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Search Bar */
+/* Streamlit's Selectbox customization is tricky, engaging general input styles */
+.stSelectbox div[data-baseweb="select"] > div {
+    background-color: #262730;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+/* Metrics Styling */
+[data-testid="stMetricValue"] {
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+}
+
+/* Signal Badges */
+.signal-buy {
+    background-color: #26a69a;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.signal-sell {
+    background-color: #ef5350;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.signal-hold {
+    background-color: #78909c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Hide Streamlit default branding if possible (via config usually, but CSS helps) */
+footer {visibility: hidden;}
+#MainMenu {visibility: hidden;}
